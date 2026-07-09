@@ -12,6 +12,7 @@ function App() {
   return (
     <div className='h-screen flex justify-center items-center bg-gradient-to-r  from-purple-600 to-blue-200'>
       <div className='p-16 bg-yellow-100 rounded-2xl shadow-lg'>
+        <h1 className='text-3xl font-bold'>Tik Tok</h1>
         <h1 className='text-3xl font-bold'>TODO LIST❤️</h1>
         <div className='flex mt-5 mb-3'>
           <input type="text" placeholder='Todo...' className='px-3 py-2 border border-blue-500 rounded-l-2xl focus:outline-none focus:ring-1 ring-blue-600'
